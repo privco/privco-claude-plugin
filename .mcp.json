@@ -2,7 +2,7 @@
   "mcpServers": {
     "privco-data-mcp": {
       "command": "npx",
-      "args": ["-y", "privco-data-mcp@latest"],
+      "args": ["-y", "privco-data-mcp@1.9.13"],
       "env": {
         "PRIVCO_API_KEY": "${user_config.api_key}"
       }
