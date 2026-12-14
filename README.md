@@ -16,7 +16,7 @@ When you enable the plugin, Claude Code prompts for your **PrivCo API key**
 (masked; stored in your system keychain, never written to config files).
 Contact <sales@privco.com> if you don't have one.
 
-That's it — the MCP server runs on demand via `npx privco-data-mcp@1.9.14` (pinned), and the
+That's it — the MCP server runs on demand via `npx privco-data-mcp@1.9.15` (pinned), and the
 skill auto-activates on PrivCo-flavored requests ("find companies that…",
 "look up <company> in PrivCo", "valuations for…").
 
